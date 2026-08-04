@@ -47,7 +47,7 @@ export default function HomePage() {
             </span>
             <h1 className="text-5xl md:text-7xl font-bold text-white leading-tight mb-6">
               Run Your Print Shop{' '}
-              <span className="text-transparent bg-clip-text gradient-primary bg-gradient-to-r from-[#2563EB] to-[#60A5FA]">
+              <span className="text-white bg-clip-text">
                 Smarter
               </span>
             </h1>
